@@ -1,7 +1,0 @@
-# Seam gate exceptions. One line per excluded seam: seam, edition, reason.
-# Read this file before trusting a green gate: a pass that used these lines is not a pass over the whole surah.
-002074|002075 both part edge: 002074 is the last ayah of segment 1 (ref 11356776, ends 1660.0) and 002075 the first of segment 2 (ref 11356759, starts 12.145). Two masters, no shared silence. Balance 0.21/0.98 is master tail against master head, not a cut defect.
-002182|002183 both part edge: segment 3 (ref 11356753, 2:126-2:182) to segment 4 (ref 11356781, 2:183-2:228). Balance 0.80/1.03 is master tail against master head.
-040077|040078 both part edge: 040077 on ref 11356821, 040078 on ref 11356795. Balance 0.85/0.60 is master tail against master head.
-002274|002275 64k threshold artifact: 128k reads 0.765/0.78 (balanced, 0.015 apart). 64k reads 0.765/2.185 because the first 2.2 s sits at -44 to -50 dB, right at the -40 dB threshold, and 64k quantisation moves the edge. Durations identical, 64k correlates 1.0 against its 128k at zero offset. Decided by the 128k master per RULES_SETTLED.
-002281|002282 64k threshold artifact: 128k reads 1.005/0.97 (balanced, 0.035 apart), 64k reads 1.26/0.975. Same cause as 002274|002275, same rule.
